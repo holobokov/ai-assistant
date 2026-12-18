@@ -1,0 +1,21 @@
+# Home Assistant - sekrety, bazy danych, logi i stan wewnętrzny
+homeassistant_config/.storage/
+homeassistant_config/.cloud/
+homeassistant_config/.HA_VERSION
+homeassistant_config/*.db
+homeassistant_config/*.db-shm
+homeassistant_config/*.db-wal
+homeassistant_config/*.log*
+homeassistant_config/secrets.yaml
+homeassistant_config/deps/
+homeassistant_config/tts/
+homeassistant_config/home-assistant.log*
+
+# ESPHome - sekrety i ciężki cache kompilacji PlatformIO/ESP-IDF
+esphome_config/.esphome/
+esphome_config/secrets.yaml
+
+# Pliki tymczasowe
+__pycache__/
+*.pyc
+.DS_Store
